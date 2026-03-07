@@ -1,8 +1,7 @@
 use std::io;
 
-mod models;
-use models::Product;
-use models::Inventory;
+use simple_pos_system::models::Product;
+use simple_pos_system::models::Inventory;
 
 fn main() {
 
