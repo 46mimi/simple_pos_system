@@ -1,3 +1,5 @@
+pub use crate::models::{Product, Inventory};
+
 pub mod models {
 
     pub enum Status {

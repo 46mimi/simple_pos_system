@@ -1,7 +1,7 @@
 use std::io;
 
-use simple_pos_system::models::Product;
-use simple_pos_system::models::Inventory;
+use simple_pos_system::Product;
+use simple_pos_system::Inventory;
 
 fn main() {
 
